@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yasu Guys — Fresh Flavor. Fast Service.</title>
+  <meta name="description" content="Yasu Guys — 4.6★ restaurant in Van Nuys. Dine-in • Curbside pickup • No-contact delivery. Open until 1 AM." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{--bg:#0b0b0b;--card:#111;--muted:#9aa0a6;--accent:#c49a4b;--white:#fff}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--white);background:linear-gradient(180deg,#050505 0%, #0b0b0b 100%);-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    /* Header */
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{font-weight:700;font-size:20px;letter-spacing:0.6px;color:var(--accent)}
+    nav{display:flex;gap:18px;align-items:center}
+    .btn{background:transparent;border:1px solid rgba(255,255,255,0.08);padding:8px 14px;border-radius:10px;font-weight:600}
+    .cta{background:linear-gradient(90deg,var(--accent),#e0b86f);color:#111;padding:10px 16px;border-radius:12px}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;padding:30px 0}
+    .hero h1{font-size:44px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .hero .actions{display:flex;gap:12px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.04);padding:18px;border-radius:14px}
+    .info-item{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .rating{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px}
+
+    /* Sections */
+    section{padding:28px 0;border-top:1px solid rgba(255,255,255,0.02)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+    .menu-item{display:flex;gap:12px;align-items:center}
+    .menu-item img{width:84px;height:64px;object-fit:cover;border-radius:8px}
+    .muted{color:var(--muted);font-size:14px}
+
+    /* Footer */
+    footer{padding:22px 0;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .hero h1{font-size:32px}
+      nav{display:none}
+    }
+
+    /* small touches */
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.03);font-weight:600}
+    .map{height:180px;border-radius:10px;background:linear-gradient(90deg,#111,#0f0f0f);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    form input,form textarea{width:100%;padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.03);color:var(--white);margin-bottom:8px}
+    .stars{color:var(--accent);font-weight:700}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">Yasu Guys</div>
+        <div class="muted">Restaurant • Van Nuys</div>
+      </div>
+      <nav>
+        <a class="btn" href="#menu">Menu</a>
+        <a class="btn" href="#reviews">Reviews</a>
+        <a class="btn" href="#contact">Contact</a>
+        <a class="cta" href="https://yasuguys.com" target="_blank">Order Online</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Yasu Guys — Fresh Flavor. Fast Service.</h1>
+          <p class="muted">4.6 ⭐ (73 reviews) • $10–20 per person • Dine-in · Curbside pickup · No‑contact delivery · Open until 1 AM</p>
+          <div class="actions">
+            <a class="cta" href="#menu">View Menu</a>
+            <a class="btn" href="https://yasuguys.com" target="_blank">Order Online</a>
+            <a class="btn" href="#contact">Get Directions</a>
+          </div>
+
+          <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+            <div class="card" style="min-width:220px">
+              <div class="info-item"><strong>Address</strong><span class="muted">14062 Vanowen St, Van Nuys, CA 91405</span></div>
+              <div class="info-item"><strong>Phone</strong><a href="tel:+18189222038">(818) 922-2038</a></div>
+              <div class="info-item"><strong>Hours</strong><span class="muted">Open · Closes 1 AM</span></div>
+            </div>
+            <div class="card" style="min-width:160px;display:flex;flex-direction:column;gap:8px;align-items:flex-start">
+              <div class="rating"><span class="stars">4.6 ★</span><small class="muted">(73 reviews)</small></div>
+              <div class="pill">$10–20 · Casual</div>
+              <div class="muted" style="font-size:13px">Offers: Dine-in · Curbside · Delivery</div>
+            </div>
+          </div>
+        </div>
+
+        <aside>
+          <div class="card">
+            <h3 style="margin:0 0 8px">Quick Links</h3>
+            <div class="muted" style="margin-bottom:8px">Send to phone · Share · Save</div>
+            <a class="btn" href="#contact">Directions</a>
+            <a class="btn" href="https://yasuguys.com" target="_blank">Order Online</a>
+            <div style="margin-top:12px" class="muted">Plus code: 5HV6+C5 Van Nuys</div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about">
+        <div class="container">
+          <h2>About Yasu Guys</h2>
+          <p class="muted">Yasu Guys is a popular Van Nuys restaurant known for delivering fresh, satisfying meals at affordable prices. With a 4.6-star rating from satisfied customers and a convenient location on Vanowen Street, Yasu Guys offers dine-in, curbside pickup, and no-contact delivery. Open daily with late hours (closes at 1 AM), it's a go-to spot for dependable, tasty food.</p>
+        </div>
+      </section>
+
+      <section id="menu">
+        <div class="container">
+          <h2>Menu</h2>
+          <p class="muted">Explore sample categories below. Replace these placeholders with your actual menu items and prices.</p>
+          <div class="grid">
+            <div class="card">
+              <h3>Bowls & Combos</h3>
+              <div class="menu-item"><img src="https://picsum.photos/seed/bowl/200/140" alt="bowl"><div><strong>Signature Yasu Bowl</strong><div class="muted">Grilled protein, rice, veggies — $12.99</div></div></div>
+              <div class="menu-item"><img src="https://picsum.photos/seed/combo/200/140" alt="combo"><div><strong>Family Combo</strong><div class="muted">Feeds 3-4 — $34.99</div></div></div>
+            </div>
+
+            <div class="card">
+              <h3>Sides & Drinks</h3>
+              <div class="menu-item"><img src="https://picsum.photos/seed/side/200/140" alt="side"><div><strong>Seaweed Salad</strong><div class="muted">$4.50</div></div></div>
+              <div class="menu-item"><img src="https://picsum.photos/seed/drink/200/140" alt="drink"><div><strong>Fountain Drinks</strong><div class="muted">$2.50</div></div></div>
+            </div>
+
+            <div class="card">
+              <h3>Desserts</h3>
+              <div class="menu-item"><img src="https://picsum.photos/seed/dessert/200/140" alt="dessert"><div><strong>Mochi</strong><div class="muted">$3.50</div></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews">
+        <div class="container">
+          <h2>Reviews</h2>
+          <div class="grid">
+            <div class="card"><strong>4.6 ★ — Very good</strong><p class="muted">"Great portions and quick service. Always fresh." — Customer A</p></div>
+            <div class="card"><strong>Excellent Late-Night Option</strong><p class="muted">"Open late and reliable — perfect after shows." — Customer B</p></div>
+            <div class="card"><strong>Friendly Staff</strong><p class="muted">"Staff is always helpful and pickup is fast." — Customer C</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="container">
+          <h2>Contact & Location</h2>
+          <div class="grid">
+            <div class="card">
+              <h3>Location</h3>
+              <div class="muted">14062 Vanowen St, Van Nuys, CA 91405</div>
+              <div class="map" style="margin-top:12px">Map Placeholder</div>
+              <div style="margin-top:12px"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=14062+Vanowen+St+Van+Nuys+CA" target="_blank">Open in Maps</a></div>
+            </div>
+
+            <div class="card">
+              <h3>Contact</h3>
+              <div class="muted">Phone: <a href="tel:+18189222038">(818) 922-2038</a></div>
+              <div class="muted">Hours: Open · Closes 1 AM</div>
+
+              <h4 style="margin-top:16px">Send us a message</h4>
+              <form id="contactForm">
+                <input type="text" id="name" placeholder="Your name" required />
+                <input type="email" id="email" placeholder="Your email" required />
+                <textarea id="message" rows="4" placeholder="Message" required></textarea>
+                <button class="cta" type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>&copy; <strong>Yasu Guys</strong> — 2025</div>
+        <div class="muted">14062 Vanowen St, Van Nuys • <a href="tel:+18189222038">(818) 922-2038</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      // Basic simulated submit — replace with real form endpoint in production
+      alert('Thanks! Your message was sent (demo).');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
